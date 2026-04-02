@@ -1,0 +1,11 @@
+android_app {
+    name: "RiverGodOTA",
+    srcs: ["src/**/*.java"],
+    resource_dirs: ["res"],
+    manifest: "AndroidManifest.xml",
+    sdk_version: "current",
+    certificate: "platform",
+    privileged: true,
+    product_specific: true,
+    overrides: ["Updater"],
+}
